@@ -37,4 +37,4 @@ prod	git@github.com:OhtuKisalli/beta.kisallioppiminen.fi.git (push)
 
 6. NOTE! You might have change git configs:
   * `git config --global push.default upstream`
-  * alternative use `git push prod master`
+  * alternative use only `git push prod master`
