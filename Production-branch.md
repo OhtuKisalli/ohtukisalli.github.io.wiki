@@ -34,3 +34,7 @@ prod	git@github.com:OhtuKisalli/beta.kisallioppiminen.fi.git (push)
 5. Now when you are in your local production-branch of dev-frontend
   * `git push` to deploy into production
   * `git push prod master` does exacly the same
+
+6. NOTE! You might have change git configs:
+  * `git config --global push.default upstream`
+  * alternative use `git push prod master`
