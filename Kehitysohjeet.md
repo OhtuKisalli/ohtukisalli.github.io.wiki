@@ -48,7 +48,7 @@ Esim. MAA6 -kurssin lisääminen onnistuu lisäämällä uusi `<option>`-element
 Kommenttien sisällä olevia tehtäviä `<!-- -->` ei tule lisätä kurssimateriaaliin.
 
 **Riippuvuudet**
-* Tulostaulun näkyminen oikein
+* Tulostaulun näkyminen oikein ja tehtävien oikea numerointi
 
 ---
 
