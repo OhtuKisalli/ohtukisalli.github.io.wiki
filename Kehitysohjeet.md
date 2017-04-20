@@ -25,7 +25,8 @@ Uusia kursseja voi lisätä "Uusi kurssi" -lomakkeeseen muokkaamalla `omat/kurss
   </select>
 </div>
 ```
-Esim. MAA6 -kurssin lisääminen onnistuu lisäämällä uusi `<option>`-elementti listaan.
+**Esimerkki**
+MAA6 -kurssin lisääminen onnistuu lisäämällä uusi `<option>`-elementti listaan.
 ```html
 <div class="col-md-6">
   <select id="courseSelect" name="courseSelect" class="form-control">
@@ -47,7 +48,7 @@ Esim. MAA6 -kurssin lisääminen onnistuu lisäämällä uusi `<option>`-element
 
 Kommenttien sisällä olevia tehtäviä `<!-- -->` ei tule lisätä kurssimateriaaliin.
 
-**Esim**
+**Esimerkki**
 ```html
 <!--
   <div class="tehtava">
