@@ -26,6 +26,7 @@ Uusia kursseja voi lisätä "Uusi kurssi" -lomakkeeseen muokkaamalla `omat/kurss
 </div>
 ```
 **Esimerkki**
+
 MAA6 -kurssin lisääminen onnistuu lisäämällä uusi `<option>`-elementti listaan.
 ```html
 <div class="col-md-6">
