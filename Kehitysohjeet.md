@@ -43,6 +43,15 @@ Esim. MAA6 -kurssin lisääminen onnistuu lisäämällä uusi `<option>`-element
 * Uusien kurssien luominen
 ---
 
+### Ei kommentoituja tehtäviä kurssimateriaaliin
+
+Kommenttien sisällä olevia tehtäviä `<!-- -->` ei tule lisätä kurssimateriaaliin.
+
+**Riippuvuudet**
+* Tulostaulun näkyminen oikein
+
+---
+
 ### Tehtävät/teoriat omiin elementteihin
 Tehtävät ja teoriaosuudet tulee jakaa oikein nimettyjen `<div>` elementtien sisään.
 
