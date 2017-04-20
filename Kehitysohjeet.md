@@ -8,6 +8,8 @@ Kokoelma sääntöjä ym. ohjeita kisallioppiminen.fi ylläpitoon ja kehittämis
 
 ### Tavoite checkboxien toiminnan vaatimukset
 
+---
+
 ### Tehtävät/teoriat omiin elementteihin
 Tehtävät ja teoriaosuudet tulee jakaa oikein nimettyjen `<div>` elementtien sisään.
 
