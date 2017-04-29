@@ -1,4 +1,28 @@
-## Production settings
+# Deploying to production
+
+Contents:
+1. Environments/branches
+2. Instuctions
+
+## 1. Environments / branches
+
+Environments:
+* Develoment / CI
+  * https://github.com/OhtuKisalli/ohtukisalli.github.io
+  * Branches:
+    * **Master**: CI - live at https://ohtukisalli.github.io/
+    * **Prodution-beta**: Mirror of productionRepository/masterBranch
+    * **Feature-branch**: Development of new features
+* Production
+  * https://github.com/OhtuKisalli/beta.kisallioppiminen.fi
+  * Branches:
+    * **Master**: Production - live at http://beta.kisallioppiminen.fi/
+* Kisallioppiminen.fi
+  * https://github.com/kisallioppiminen/kisallioppiminen.github.io
+  * Branches
+    * **Master**: Production - live at http://kisallioppiminen.fi/
+ 
+## 2. Instructions
 
 ### Making a production branch
 
