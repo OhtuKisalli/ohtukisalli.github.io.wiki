@@ -7,17 +7,17 @@ Contents:
 ## 1. Environments / branches
 
 Environments:
-* Develoment / CI
+* Develoment / CI "Dev-front"
   * https://github.com/OhtuKisalli/ohtukisalli.github.io
   * Branches:
     * **Master**: CI - live at https://ohtukisalli.github.io/
     * **Prodution-beta**: Mirror of productionRepository/masterBranch
     * **Feature-branch**: Development of new features
-* Production
+* Production "Beta"
   * https://github.com/OhtuKisalli/beta.kisallioppiminen.fi
   * Branches:
     * **Master**: Production - live at http://beta.kisallioppiminen.fi/
-* Kisallioppiminen.fi
+* Original "Kisallioppiminen.fi" 
   * https://github.com/kisallioppiminen/kisallioppiminen.github.io
   * Branches
     * **Master**: Production - live at http://kisallioppiminen.fi/
