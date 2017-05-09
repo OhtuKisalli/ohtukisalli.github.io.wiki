@@ -1,5 +1,3 @@
-# ID:den muuttaminen UUID:ksi
-
 Oppimisen seurannan oikeanlaisen toiminnan edellytyksenä on, että kaikkien tehtävien `div`-elementtien ID-arvot ovat uniikkeja. Internetistä löytyy useita UUID:tä generoivia sivustoja, kuten esim. [uuidgenerator.net](https://www.uuidgenerator.net). Mikäli kuitenkin halutaan vaihtaa useampi ID kerrallaan, esim. koko kurssimateriaalin IDt, on järkevämpää käyttää skriptiä.
 
 Ohtukisällin juurikansiosta löytyvässä `_id-scripts` -kansiossa on kaksi Ruby-skriptiä, `check_IDs.rb` sekä `change_ID_to_UUID.rb`. Skriptien käyttö vaatii Ruby-ympäristön asentamisen, johon löytyy ohjeet esim. [Ruby-sivustolta](https://www.ruby-lang.org/en/documentation/installation/).
