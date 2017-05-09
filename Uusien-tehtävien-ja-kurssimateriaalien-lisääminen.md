@@ -1,7 +1,3 @@
-# Kisallioppiminen.fi kehitysohjeet
-
-Kokoelma sääntöjä ym. ohjeita kisallioppiminen.fi ylläpitoon ja kehittämiseen.
-
 ## Kurssimateriaalin muotoilut
 
 ### Button.js toiminnan vaatimukset
