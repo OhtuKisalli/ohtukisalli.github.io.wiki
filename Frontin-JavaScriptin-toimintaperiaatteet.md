@@ -59,8 +59,13 @@ Projekti on frontin testaamisen suhteen jäänyt vähän vajaaksi, mutta rakenne
 
 Koska kaikki liikenne tapahtuu `backend.js` tiedostossa, joka on hyvin pieni, voidaan backend-luokka mockata. Käytännössä tämä tapahtuu siten, että funktion sisälle luodaan paikallinen backend-luokka, joka antaa ennaltamäärättyä hard code dataa. `backend.js` käyttää suurimmaksi osaksi jo hyvin tunnettuja ja käytettyjä natiiveja JavaScript-funktioita, jonka takia kyseisen luokan testaaminen on jätetty tarpeettomana.
 
-Loput luokat, eli muut kuin Backend ja View, sisältävät lähinnä logiikkaa, joka on erikseen helppo testata.
+Loput luokat, eli muut kuin Backend ja View, sisältävät lähinnä logiikkaa, jota on erikseen helppo testata.
 
 Selenium-testejä, eli käyttäjän simulointia on tehty hyvin vähän. Se on jätetty vähemmälle sen takia, että ulkoasu on saattanut muuttua, jonka takia olisi testejä joutunut kirjoittamaan uudelleen. Tiedoston `view.js` testaaminen on ajanut lähes samaa asiaa.
 
+
 # Jatkokehitysideoita
+
+Projekti on kärsinyt eniten asynkronisista ongelmista ja erittäin vapaasta rakenteesta. Projektin muuttaminen Reactiksi on käynyt mielessä, mutta totesimme, että ehkä aikaa ei riitä Reactin opetteluun, koska ominaisuuksia oli saatava nopeasti valmiiksi. On kuitenkin arvioita, että monet vastaan tulleet ongelmat olisivat saattaneet olla triviaaleja, jos taustalla olisi käytetty kunnollista kehystä (frameworkkia).
+
+Tämä projekti kannattaa ensitöiksi muuttaa Reactiksi tai vastaavaksi ja vasta sitten jatkokehittää.
