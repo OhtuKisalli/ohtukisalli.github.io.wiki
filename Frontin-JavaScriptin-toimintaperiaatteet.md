@@ -42,6 +42,12 @@ Sisältää kolme funktiota: `post()`, `get()` ja `delete()`. Koska palvelin toi
 
 `backend.js`:n kautta tehtävät kutsut palauttavat aina [Promisen](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) ja ne päätyvät joko *fulfilled* tai *rejected*-tilaan. Tätä ominaisuutta voi käyttää hyödyksi asynkronisten kutsujen hallitsemiseksi. Likimain kaikki frontendin palvelinkutsut käyttävät `backend.js`:ää kutsuihin.
 
+## scoreboard.js
+
+Luokan vastuulla on tulostaulun luominen oppilaalle sekä opettajalle. Luokkaan liittyy läheisesti `fullscreen.js`, jonka vastuulla on tulostaulun avaaminen uudella välilehdellä. `scoreboard.js` on "herkkä" siinä mielessä, että se ei kykene näyttämään tulostaulua, jos palvelimelta saadaan vähänkin virheellistä dataa. Kehityksen aikana muutamaan kertaan kävi niin, että development-palvelimen (Heroku) data meni solmuun, eikä `scoreboard.js` osannut näyttää tulostaulua. Tämä korjaantui palvelimen datan resetoinnilla.
+
+`scoreboard.js`:n toiminnan kannalta on myös kriittistä, että materiaalin tehtävät on synkronoitu frontendin ja backendin välillä. Tulostaulu saattaa hajota, jos jommassa kummassa on enemmän tehtäviä. Frontend hakee tehtävät aina tulostaulua tehdessä käyttämällä luokkaa `exercises.js`, mikä hakee kurssin tehtävät frontendistä kurssisivuilta.
+
 # Kommunikointi palvelimen kanssa
 
 Kaikki frontendin ja backendin välinen kommunikointi tapahtuu REST-mallin mukaisesti. Data on aina JSON-muodossa. Kutsujen JSON-formaatti on määritelty tarkemmin Backend-API-dokumentaatiossa.
