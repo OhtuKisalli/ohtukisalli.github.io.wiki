@@ -23,7 +23,7 @@ Toinen tarkoitus on automatisoida linkit sen mukaan, missä ympäristössä on, 
 
 ## button.js
 
-Luo tehtäviin nappulat, joiden avulla opiskelija voi merkata tehtävät tehdyksi. `button.js` tiedostossa on kuitenkin melko tärkeitä funktioita, mutta `button.js`:n on oltava ladattu, ennen kuin muut luokat voivat käyttää sen funktioita. Asynkronisuusongelmat voidaan ratkaista luomalla ilmentymiä suoraan `button.js`:n sisälle, kuten ScheduleManager-luokka tekee.
+Luo tehtäviin nappulat, joiden avulla opiskelija voi merkata tehtävät tehdyksi. Luokan nimi voi olla hieman harhaanjohtava, sillä sen vastuulla on tehtävänappien toiminnallisuuden lisäksi muitakin tärkeitä tehtäviä, kuten selattavan kurssin tietojen asettaminen, oppilaan tehtävien hakeminen sekä tehtyjen tehtävien värittäminen. Ohjelma suorittaa eri funktioita riippuen siitä, onko käyttäjä oppilas vai opettaja. `button.js`:n konstruktoriin asetetaan aina selattavan kurssin kurssiavain ja kurssi-id, mikäli oppilas tai opettaja on kurssilla. `button.js`:n on oltava ladattu, ennen kuin muut luokat voivat käyttää sen funktioita. Asynkronisuusongelmat voidaan ratkaista luomalla ilmentymiä suoraan `button.js`:n sisälle, kuten ScheduleManager-luokka tekee.
 
 
 ## view.js
@@ -38,7 +38,9 @@ Pyrkii pitämään evästeet ajantasalla palvelimen session kanssa, eli periaatt
 
 ## backend.js
 
-Sisältää kolme funktiota: `post()`, `get()` ja `delete()`. Koska palvelin toimii REST:mäisesti, nämä funktiot sopivilla argumenteilla riittävät kaikkeen kommunikaatioon palvelimen kanssa.
+Sisältää kolme funktiota: `post()`, `get()` ja `delete()`. Koska palvelin toimii REST:mäisesti, nämä funktiot sopivilla argumenteilla riittävät kaikkeen kommunikaatioon palvelimen kanssa. Muuttuja `BACKEND_BASE_URL` määritetään tiedostossa `common.js`.
+
+`backend.js`:n kautta tehtävät kutsut palauttavat aina [Promisen](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) ja ne päätyvät joko *fulfilled* tai *rejected*-tilaan. Tätä ominaisuutta voi käyttää hyödyksi asynkronisten kutsujen hallitsemiseksi. Likimain kaikki frontendin palvelinkutsut käyttävät `backend.js`:ää kutsuihin.
 
 
 # Projektiin liittyvät asetukset
