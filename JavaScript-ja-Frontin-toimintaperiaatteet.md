@@ -22,9 +22,24 @@ Toinen tarkoitus on automatisoida linkit sen mukaan, missä ympäristössä on, 
 
 
 ## button.js
+
+Luo tehtäviin nappulat, joiden avulla opiskelija voi merkata tehtävät tehdyksi. `button.js` tiedostossa on kuitenkin melko tärkeitä funktioita, mutta `button.js`:n on oltava ladattu, ennen kuin muut luokat voivat käyttää sen funktioita. Asynkronisuusongelmat voidaan ratkaista luomalla ilmentymiä suoraan `button.js`:n sisälle, kuten ScheduleManager-luokka tekee.
+
+
 ## view.js
+
+Kaikkien luokkien tulisi tehdä DOM-manipulointia tämän kautta. Helpottaa testaamista, josta lisää "Testaaminen" osiossa. `view.js` funktiot ottavat parametreina dataa, joka suoraan näytetään (mahdollisesti iteroinnin jälkeen). Tiedon käsittely ja analysointi tapahtuu muissa luokissa, jonka jälkeen View-ilmentymä kutsutaan piirtämään tieto HTML-dokumenttiin.
+
+
 ## session.js
+
+Pyrkii pitämään evästeet ajantasalla palvelimen session kanssa, eli periaatteessa peilaa palvelimen sessiota. Evästeitä on huomattavasti helpompi käsitellä, eikä sen ansiosta tarvitse ottaa jatkuvasti yhteyttä palvelimeen. Muiden luokkien ilmentymät voivat kysyy suoraan Sessiolta tai evästeistä esimerkiksi kirjautuneen käyttäjän etunimeä tai oppilas-statusta, ottamatta yhteyttä palvelimeen.
+
+
 ## backend.js
+
+Sisältää kolme funktiota: `post()`, `get()` ja `delete()`. Koska palvelin toimii REST:mäisesti, nämä funktiot sopivilla argumenteilla riittävät kaikkeen kommunikaatioon palvelimen kanssa.
+
 
 # Projektiin liittyvät asetukset
 
