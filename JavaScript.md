@@ -9,9 +9,10 @@ Tiedostoilla on melko monimutkainen hierarkia, joka määrää niiden latausjär
 
 Käytännössä kaikki tiedostot lukuunottamatta tiedostoja `init.js` ja `common.js` ovat yksinkertaisia luokkia. Yksinkertaisia siinä mielessä, että luokkilla ei ole tehty perintää ja useimmista luokista on tehty ainoastaan yksi ilmentymä, eli luokat olisivat voineet olla täysin staattisiakin. `Session` luokka, jonka koodi on `session.js` tiedostossa, on projektin ainoa kokonaan staattinen luokka ja se on staattinen ainoastaan kokeilumielessä. Ovatko projektin luokat staattisia vai ei, ei näyttisi olevan mitään ihmeellistä eroa tässä projektissa.
 
-Jokainen funktio voisi siis olla globaalinen, mutta luokkamalli on otettu käyttöön lähinnä selkeyden takia. Ilmentymiä voidaan luoda toisten luokkien sisällä ja JavaScript-tiedostoja saatetaan ladata myös tapauskohtaisesti riippuen siitä, millä sivuilla käyttäjä on.
+Jokainen funktio voisi siis olla globaalinen, mutta luokkamalli on otettu käyttöön lähinnä selkeyden takia. Ilmentymiä saatetaan luoda toisten luokkien sisällä ja JavaScript-tiedostoja saatetaan ladata myös tapauskohtaisesti riippuen siitä, millä sivuilla käyttäjä on.
 
 Joissain JavaScript tiedostoista on JSDoc, jonka avulla voi perehtyä yksityiskohtaisemmin tiedoston toimintaan. Tässä kuitenkin vielä listataan tärkeimmät tiedostot ja niiden tarkoitukset.
+
 
 ## common.js
 ## button.js
@@ -19,5 +20,20 @@ Joissain JavaScript tiedostoista on JSDoc, jonka avulla voi perehtyä yksityisko
 ## session.js
 ## backend.js
 
+# Projektiin liittyvät asetukset
+
 # Testaaminen
+
+Testit käynnistetään projektin juurikansiosta komennolla `npm test`, joka on npm-scripti. Scripti on tiedostossa `package.json`. Testauksen moottorina on käytetty Karmaa ja frameworkkina Jasminea. Testaukseen liittyvät configuraatiot ovat `karma.conf.js` tiedostossa, ja testitiedostot sijaitsevat `js/_test/*` kansiossa. Kannattaa huomioida, että testien latausjärjestyksellä on väliä, ja se on muokattavissa Karman configuraatiotiedostossa. Käytännössä ensin ladataan jquery, koska jotkut tiedostot ovat siitä riippuvaisia. Tämän jälkeen kaikki normaalit tiedostot ja vasta sitten testitiedostot.
+
+Kansiosta `_coverage` löytyy testiin liittyvät statistiikat, kuten kattavuus ja laatu.
+
+Projekti on frontin testaamisen suhteen jäänyt vähän vajaaksi, mutta rakenne on melko valmis. `view.js` sisältää ainoastaan DOM-puuta manipuloivaa koodia, jonka ansiosta ainoastaan sitä varten tarvitsee kirjoittaa ns. fixtureja, eli pieniä HTML-pätkiä. Käytännössä tämä yleensä tarkoittaa yhtä DIV-elementtiä, jolla on jokin ID. `view.test.js` tarkistaa fixtureiden avulla manipuloiko `view.js` funktio (fixture) DOM-rakennetta oikein.
+
+Koska kaikki liikenne tapahtuu `backend.js` tiedostossa, joka on hyvin pieni, voidaan backend-luokka mockata. Käytännössä tämä tapahtuu siten, että funktion sisälle luodaan paikallinen backend-luokka, joka antaa ennaltamäärättyä hard code dataa. `backend.js` käyttää suurimmaksi osaksi jo hyvin tunnettuja ja käytettyjä natiiveja JavaScript-funktioita, jonka takia kyseisen luokan testaaminen on jätetty tarpeettomana.
+
+Loput luokat, eli muut kuin Backend ja View, sisältävät lähinnä logiikkaa, joka on erikseen helppo testata.
+
+Selenium-testejä, eli käyttäjän simulointia on tehty hyvin vähän. Se on jätetty vähemmälle sen takia, että ulkoasu on saattanut muuttua, jonka takia olisi testejä joutunut kirjoittamaan uudelleen. Tiedoston `view.js` testaaminen on ajanut lähes samaa asiaa.
+
 # Jatkokehitysideoita
