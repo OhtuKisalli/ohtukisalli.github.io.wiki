@@ -45,7 +45,7 @@ Sisältää kolme funktiota: `post()`, `get()` ja `delete()`. Koska palvelin toi
 
 # Projektiin liittyvät asetukset
 
-Porjekti käyttää linttaukseen (eng. linting) eslinttiä. Konfiguraatiotiedosto on `eslintrc.js`.
+Porjekti käyttää linttaukseen (eng. linting) eslinttiä. Konfiguraatiotiedosto on `.eslintrc.js`.
 
 Tern on JavaScriptin automaattinen täydentäjä/ehdottaja, joka on mahdollista saada joihinkin editoreihin. Jotkut editorit antavat täydennyksen myös ilman terniä. Ternin konfiguraatio on tiedostossa `.tern-project`.
 
