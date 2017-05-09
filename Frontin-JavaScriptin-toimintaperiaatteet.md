@@ -42,6 +42,11 @@ Sisältää kolme funktiota: `post()`, `get()` ja `delete()`. Koska palvelin toi
 
 `backend.js`:n kautta tehtävät kutsut palauttavat aina [Promisen](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) ja ne päätyvät joko *fulfilled* tai *rejected*-tilaan. Tätä ominaisuutta voi käyttää hyödyksi asynkronisten kutsujen hallitsemiseksi. Likimain kaikki frontendin palvelinkutsut käyttävät `backend.js`:ää kutsuihin.
 
+# Kommunikointi palvelimen kanssa
+
+Kaikki frontendin ja backendin välinen kommunikointi tapahtuu REST-mallin mukaisesti. Data on aina JSON-muodossa. Kutsujen JSON-formaatti on määritelty tarkemmin Backend-API-dokumentaatiossa.
+
+Palvelin palauttaa virheilmoituksia, mikäli kutsu ei onnistu tai käyttäjällä ei ole oikeuksia hakea dataa yms. Nämä kutsut päätyvät aina `backend.js`:ssä *rejected*-tilaan.
 
 # Projektiin liittyvät asetukset
 
