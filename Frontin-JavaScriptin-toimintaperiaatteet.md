@@ -48,6 +48,10 @@ Luokan vastuulla on tulostaulun luominen oppilaalle sekä opettajalle. Luokkaan 
 
 `scoreboard.js`:n toiminnan kannalta on myös kriittistä, että materiaalin tehtävät on synkronoitu frontendin ja backendin välillä. Tulostaulu saattaa hajota, jos jommassa kummassa on enemmän tehtäviä. Frontend hakee tehtävät aina tulostaulua tehdessä käyttämällä luokkaa `exercises.js`, mikä hakee kurssin tehtävät frontendistä kurssisivuilta.
 
+## numbering.js
+
+Luokan vastuulla on tehtävien numerointi. Tehtävänumerot eivät ole kovakoodattuja, vaan ne luodaan "lennosta" aina sivua ladattaessa. Tämä tiedosto on vanhasta forkatusta MOOC-sivustosta, eikä ole meidän tekemä. Luokkaan liittyy läheisesti `numbering4print.js`, ilmeisesti print.html-sivuja varten, mutta se ei näytä toimivan suunnitellulla tavalla.
+
 # Kommunikointi palvelimen kanssa
 
 Kaikki frontendin ja backendin välinen kommunikointi tapahtuu REST-mallin mukaisesti. Data on aina JSON-muodossa. Kutsujen JSON-formaatti on määritelty tarkemmin Backend-API-dokumentaatiossa.
