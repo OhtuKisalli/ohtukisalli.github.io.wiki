@@ -43,6 +43,12 @@ Sisältää kolme funktiota: `post()`, `get()` ja `delete()`. Koska palvelin toi
 
 # Projektiin liittyvät asetukset
 
+Porjekti käyttää linttaukseen (eng. linting) eslinttiä. Konfiguraatiotiedosto on `eslintrc.js`.
+
+Tern on JavaScriptin automaattinen täydentäjä/ehdottaja, joka on mahdollista saada joihinkin editoreihin. Jotkut editorit antavat täydennyksen myös ilman terniä. Ternin konfiguraatio on tiedostossa `.tern-project`.
+
+Projekti on löyhästi node-projekti. Asennettuja paketteja voi katsoa tiedostosta `package.json`.
+
 # Testaaminen
 
 Testit käynnistetään projektin juurikansiosta komennolla `npm test`, joka on npm-scripti. Scripti on tiedostossa `package.json`. Testauksen moottorina on käytetty Karmaa ja frameworkkina Jasminea. Testaukseen liittyvät configuraatiot ovat `karma.conf.js` tiedostossa, ja testitiedostot sijaitsevat `js/_test/*` kansiossa. Kannattaa huomioida, että testien latausjärjestyksellä on väliä, ja se on muokattavissa Karman configuraatiotiedostossa. Käytännössä ensin ladataan jquery, koska jotkut tiedostot ovat siitä riippuvaisia. Tämän jälkeen kaikki normaalit tiedostot ja vasta sitten testitiedostot.
