@@ -15,6 +15,12 @@ Joissain JavaScript tiedostoista on JSDoc, jonka avulla voi perehtyä yksityisko
 
 
 ## common.js
+
+Sisältää kaksi toisistaan hyvin poikkeavaa tarkoitusta. Se rikastuttaa Document-luokkaa evästeiden käsittelyyn liittyvillä funktioilla. Syy miksi siellä on sekä HTMLDocument- ja Document-luokka johtuu siitä, että toinen liittyy Microsoftin selaimiin, joilla on muista selaimista poiketen erilainen nimi Document-luokalle.
+
+Toinen tarkoitus on automatisoida linkit sen mukaan, missä ympäristössä on, eli mitä palvelinta frontin tulisi käyttää.
+
+
 ## button.js
 ## view.js
 ## session.js
