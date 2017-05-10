@@ -54,7 +54,7 @@ Luokan vastuulla on tehtävien numerointi. Tehtävänumerot eivät ole kovakooda
 
 ## Vanhat/Uudet JavaScript-tiedostot
 
-JavaScript-tiedostot, jotka tulivat vanhan, forkatun MOOC alustan mukana
+JavaScript-tiedostot, jotka tulivat vanhan, forkatun MOOC-alustan mukana
 
 * `jquery-ui.js`
 * `jquery.js`
