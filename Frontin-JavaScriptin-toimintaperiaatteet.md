@@ -52,6 +52,37 @@ Luokan vastuulla on tulostaulun luominen oppilaalle sekä opettajalle. Luokkaan 
 
 Luokan vastuulla on tehtävien numerointi. Tehtävänumerot eivät ole kovakoodattuja, vaan ne luodaan "lennosta" aina sivua ladattaessa. Tämä tiedosto on vanhasta forkatusta MOOC-sivustosta, eikä ole meidän tekemä. Luokkaan liittyy läheisesti `numbering4print.js`, ilmeisesti print.html-sivuja varten, mutta se ei näytä toimivan suunnitellulla tavalla.
 
+## Vanhat/Uudet JavaScript-tiedostot
+
+JavaScript-tiedostot, jotka tulivat vanhan, forkatun MOOC alustan mukana
+
+* `jquery-ui.js`
+* `jquery.js`
+* `material.js`
+* `menu.js`
+* `mooc.js`
+* `numbering.js`
+* `numbering4print.js`
+
+JavaScript-tiedostot, jotka lisättiin ohjelmistotuotantoprojektin aikana
+
+* `/button/button.js`
+* `backend.js`
+* `common.js`
+* `course.js`
+* `courselist.js`
+* `exercises.js`
+* `fullscreen.js`
+* `init.js`
+* `join_course.js`
+* `scheduleCheckbox.js`
+* `scheduleManager.js`
+* `scoreboard.js`
+* `session.js`
+* `sorttable.js`
+* `statistics.js`
+* `view.js`
+
 # Kommunikointi palvelimen kanssa
 
 Kaikki frontendin ja backendin välinen kommunikointi tapahtuu REST-mallin mukaisesti. Data on aina JSON-muodossa. Kutsujen JSON-formaatti on määritelty tarkemmin Backend-API-dokumentaatiossa.
