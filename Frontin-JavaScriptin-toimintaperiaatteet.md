@@ -89,6 +89,17 @@ Kaikki frontendin ja backendin välinen kommunikointi tapahtuu REST-mallin mukai
 
 Palvelin palauttaa virheilmoituksia, mikäli kutsu ei onnistu tai käyttäjällä ei ole oikeuksia hakea dataa yms. Nämä kutsut päätyvät aina `backend.js`:ssä *rejected*-tilaan.
 
+# Autentikointi ja sessio
+
+Kirjautuminen tapahtuu Googlen avustuksella. Käytännössä palvelin kysyy Googlelta, tunteeko tämä kyseisen henkilön. Jos Googleen ei ole aikaisemmin kirjautunut, Google pyytää käyttäjää tunnistautumiaan salasanalla. Tämän jälkeen palvelin saa Googlelta henkilön etu- ja sukunimen, sekä sähköpostin ja luo palvelimella käyttäjälle session. Jos palvelin huomaa, että käyttäjä ei ole aikaisemmin käyttänyt palvelua, se lisää käyttäjän tietokantaansa. Rekisteröiti- ja kirjautumistapahtuma ovat käyttäjälle lähes identtinen tapahtuma.
+
+Uloskirjautuminen poistaa palvelimen session. Kannattaa huomata, että Googleen ollaan todennäköisesti edelleen kirjauduttu. Googlea tarvitaan ainoastaan kirjautumisen yhteydessä, mutta sen jälkeen Googlella ei ole enää mitään tekemistä (ohtu) palvelun kanssa. Google- ja Ohtupalvelu toimivat siis erikseen.
+
+Autentikoimiseen liittyviä asetuksia voi hallita osoitteessa [console.developer.google.com](console.developer.google.com). Kirjautumistunnuksena käytä projektin omaa Google-tunnusta. Hallintapaneelissa voidaan asettaa frontin ja backendin osoitteita. Jos osoitteet muuttuvat, tulee nämä tiedot päivittää myös Googlelle. Muuten kirjautuminen ei enää toimi.
+
+Palvelin käyttää kirjautumiseen gemiä devise, ominiauth ja omniauth-auth2-googlea.
+
+
 # Projektiin liittyvät asetukset
 
 Porjekti käyttää linttaukseen (eng. linting) eslinttiä. Konfiguraatiotiedosto on `.eslintrc.js`.
